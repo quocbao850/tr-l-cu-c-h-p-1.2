@@ -1,0 +1,10 @@
+{
+  "name": "Trợ lý cuộc họp AI beta 1.2",
+  "description": "Một tiện ích mở rộng Chrome mạnh mẽ sử dụng API Gemini để nghe và hiểu các cuộc trò chuyện bằng tiếng Việt, sau đó chuyển đổi bản ghi thành các định dạng văn bản chuyên nghiệp.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

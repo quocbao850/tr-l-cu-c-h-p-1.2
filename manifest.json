@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Trợ lý cuộc họp AI",
+  "version": "1.0",
+  "description": "Một ứng dụng mạnh mẽ sử dụng API Gemini để nghe và hiểu các cuộc trò chuyện bằng tiếng Việt, sau đó chuyển đổi bản ghi thành các định dạng văn bản chuyên nghiệp như thông báo, biên bản cuộc họp và danh sách công việc.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/icon192.png",
+      "48": "images/icon192.png",
+      "128": "images/icon192.png"
+    }
+  },
+  "icons": {
+    "16": "images/icon192.png",
+    "48": "images/icon192.png",
+    "128": "images/icon192.png"
+  }
+}
